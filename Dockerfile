@@ -1,4 +1,4 @@
-FROM node:7.5.0
+FROM node:24
 
 RUN useradd --user-group --create-home --shell /bin/false app
 
